@@ -1,0 +1,18 @@
+Package: enrichSimple
+Type: Package
+Title: Simple GO BP and KEGG Enrichment Workflow
+Version: 0.0.1
+Authors@R: 
+    person("Shaoguang", "An", email = "your_email@example.com", role = c("aut", "cre"))
+Description: A simple and robust workflow for GO BP and KEGG enrichment analysis,
+    with Excel export and quick barplot visualization.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    clusterProfiler,
+    org.Hs.eg.db,
+    openxlsx,
+    ggplot2
