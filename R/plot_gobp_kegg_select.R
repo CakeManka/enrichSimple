@@ -7,10 +7,6 @@
 #' @return A list containing GO BP results, KEGG results, gene ID mapping,
 #' merged tables, summary, output file path, and timeout.
 #' @export
-run_gobp_kegg <- function(x, file = "enrichment_results.xlsx", timeout = 300) {
-  ...
-}
-
 plot_gobp_kegg_selected <- function(
     res,
     gene_set,
